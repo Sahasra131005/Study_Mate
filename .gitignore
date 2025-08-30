@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Audio files
+audio_files/*.mp3
+audio_files/*.wav
+
+# Models
+models/*.zip
+models/vosk-*
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# VSCode
+.vscode/launch.json
+
+# Temporary files
+temp_audio.*
